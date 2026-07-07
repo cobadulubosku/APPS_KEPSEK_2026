@@ -1,0 +1,11 @@
+{
+  "name": "SISD - Sistem Informasi Sekolah Dasar",
+  "description": "Modern School Information System for Primary Schools using Google Sheets as Database.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
